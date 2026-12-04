@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 CLI for scrape-it. A Node.js scraper for humans. :rocket:
 
 #### Params
-
 - **Number** `a`: Param descrpition.
 - **Number** `b`: Param descrpition.
 
